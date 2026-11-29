@@ -51,7 +51,7 @@ pycparser==3.12
 pycryptodome==4.5.0
 pydantic==2.14.3
 pydantic_core==2.50.5
-pymilvus==2.3.5
+pymilvus==3.0.3
 python-dateutil==2.8.2
 python-dotenv==1.2.4
 pytz==2026.6
